@@ -4,9 +4,6 @@ Experimental codebase for the study ***"Beyond Labels: Evaluating the Efficacy o
 
 This repository implements the **Dual-Stream Semantic-Structural Imputation Framework** in [`Beyond_Labels.ipynb`](Beyond_Labels.ipynb) and benchmarks it against four classical and neural baselines plus three ablation variants across multiple missingness mechanisms, missingness rates, and random seeds.
 
-> [!CAUTION]
-> **Security note before pushing to GitHub:** Cell 2 of `Beyond_Labels.ipynb` currently contains a hardcoded `HF_TOKEN` fallback value (`os.environ["HF_TOKEN"] = "..."`). Remove that line and rotate the token in your Hugging Face settings before making the repository public. Load `HF_TOKEN` from your environment or a git-ignored `.env` file instead.
-
 ---
 
 ## Research Questions
