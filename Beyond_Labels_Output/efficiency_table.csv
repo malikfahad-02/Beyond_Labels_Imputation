@@ -1,0 +1,11 @@
+label,elapsed_mean,elapsed_std,mem_mean_mb,mem_std_mb,n_runs
+AblNoFocal_sec,49.479,48.0188,33.8833,31.7257,90
+AblSemanticOnly_sec,0.2918,0.3251,8.6004,6.6442,90
+AblStructuralOnly_sec,47.0626,44.7528,33.8837,31.7248,90
+GAT_Training_sec,36.6402,38.3406,0.2441,0.0243,90
+Inference_sec,0.7425,0.8392,1.0131,1.116,90
+MICE_Inference_sec,102.6994,129.7841,3.4426,2.2647,90
+MissForest_Inference_sec,87.7021,68.5806,3.7736,2.6629,90
+Mode_Inference_sec,4.3843,4.1726,1.7371,1.227,90
+RF_Training_sec,11.0922,7.2302,2.4012,1.3471,90
+SemNN_Inference_sec,1.2308,1.8895,31.0856,27.4218,90

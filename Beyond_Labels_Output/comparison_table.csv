@@ -1,0 +1,13 @@
+Dataset,Model,Accuracy,Macro-F1,SCS
+Adult Census,Mode,0.5819,0.2411,0.6804
+Adult Census,MICE,0.6382,0.4678,0.7219
+Adult Census,MissForest,0.638,0.4736,0.7216
+Adult Census,SemNN,0.397,0.1116,0.5736
+Adult Census,SemanticOnly,0.4823,0.4643,0.6031
+Adult Census,DualStream,0.6617,0.5233,0.7374
+Early Stage Diabetes Risk,Mode,0.828,0.8273,0.9542
+Early Stage Diabetes Risk,MICE,0.7753,0.7746,0.9401
+Early Stage Diabetes Risk,MissForest,0.7774,0.7767,0.9407
+Early Stage Diabetes Risk,SemNN,0.6683,0.6593,0.9116
+Early Stage Diabetes Risk,SemanticOnly,0.521,0.5126,0.8723
+Early Stage Diabetes Risk,DualStream,0.6588,0.6541,0.9091

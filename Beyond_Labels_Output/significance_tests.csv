@@ -1,0 +1,19 @@
+Dataset,Mechanism,Missing Rate,DualStream_F1_mean,MissForest_F1_mean,t_statistic,p_value,significant_005
+Adult Census,MCAR,0.1,0.5308,0.4791,264.4389,0.0,True
+Adult Census,MCAR,0.3,0.5034,0.4673,655.7159,0.0,True
+Adult Census,MCAR,0.5,0.5258,0.4686,803.0367,0.0,True
+Adult Census,MNAR,0.1,0.5116,0.484,168.6145,0.0,True
+Adult Census,MNAR,0.3,0.5061,0.4526,255.7535,0.0,True
+Adult Census,MNAR,0.5,0.5047,0.4192,1670.5964,0.0,True
+Amazon Reviews,MCAR,0.1,1.0,1.0,,,False
+Amazon Reviews,MCAR,0.3,1.0,1.0,,,False
+Amazon Reviews,MCAR,0.5,1.0,1.0,,,False
+Amazon Reviews,MNAR,0.1,1.0,1.0,,,False
+Amazon Reviews,MNAR,0.3,1.0,1.0,,,False
+Amazon Reviews,MNAR,0.5,1.0,1.0,,,False
+Early Stage Diabetes Risk,MCAR,0.1,0.6923,0.7832,-32.6075,0.0,True
+Early Stage Diabetes Risk,MCAR,0.3,0.6877,0.7621,-58.057,0.0,True
+Early Stage Diabetes Risk,MCAR,0.5,0.6351,0.775,-193.322,0.0,True
+Early Stage Diabetes Risk,MNAR,0.1,0.6992,0.7187,-3.822,0.0187,True
+Early Stage Diabetes Risk,MNAR,0.3,0.6301,0.7949,-284.121,0.0,True
+Early Stage Diabetes Risk,MNAR,0.5,0.6055,0.7694,-143.8277,0.0,True
